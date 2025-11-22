@@ -1,0 +1,26 @@
+[
+  {
+    "id": "aca05dcc",
+    "name": "Abdul Wahab",
+    "age": 19,
+    "grade": "Uni",
+    "gpa": 3.0,
+    "notes": "I am in Hamdard University"
+  },
+  {
+    "id": "5ee48168",
+    "name": "Muhammad Fakhir Khan",
+    "age": 20,
+    "grade": "A",
+    "gpa": 90.0,
+    "notes": ""
+  },
+  {
+    "id": "ee6f2d1c",
+    "name": "Hamiz",
+    "age": 22,
+    "grade": "B",
+    "gpa": 74.0,
+    "notes": ""
+  }
+]
